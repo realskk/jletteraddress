@@ -120,7 +120,7 @@
   \fi
   \noindent %
   \begin{picture}(100,148)(0,0)%
-    \put(43,136){ %
+    \put(41,134){ %
       \vtop to 8truemm{\vfil\hbox{\fontsize{15pt}{0pt}\selectfont%
         \hbox to 7truemm{\hfil\StrChar{#3}{1}\hfil}%
         \hbox to 7truemm{\hfil\StrChar{#3}{2}\hfil}%
