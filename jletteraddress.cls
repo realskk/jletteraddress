@@ -143,7 +143,7 @@
         \parbox<t>[t]{55truemm}{\hfil\@sendername}\hfil}
     \put(7,80){\fontsize{15pt}{0pt}\selectfont%
         \parbox<t>[t]{55truemm}{\hfil\@sendernameb}\hfil}
-    \put(3.5,27){ %
+    \put(3.5,24){ %
       \vtop to 6.5truemm{\vfil\hbox{\fontsize{12pt}{0pt}\selectfont%
         \hbox to 4truemm{\hfil\StrChar{\@senderpostcode}{1}\hfil}%
         \hbox to 4truemm{\hfil\StrChar{\@senderpostcode}{2}\hfil}%
